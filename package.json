@@ -1,0 +1,20 @@
+{
+  "name": "babel-versions-demo",
+  "version": "1.0.0",
+  "description": "演示不同Babel版本对ES语法的支持情况",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd babel6 && npm install && cd ../babel7.0 && npm install && cd ../babel7.9 && npm install",
+    "build:all": "npm run build:babel6 && npm run build:babel7.0 && npm run build:babel7.9",
+    "build:babel6": "cd babel6 && npm run build",
+    "build:babel7.0": "cd babel7.0 && npm run build", 
+    "build:babel7.9": "cd babel7.9 && npm run build",
+    "test:all": "npm run test:babel6 && npm run test:babel7.0 && npm run test:babel7.9",
+    "test:babel6": "cd babel6 && npm start",
+    "test:babel7.0": "cd babel7.0 && npm start",
+    "test:babel7.9": "cd babel7.9 && npm start"
+  },
+  "keywords": ["babel", "es6", "es2015", "es2016", "es2017", "es2018", "es2019", "es2020", "es2021", "es2022"],
+  "author": "",
+  "license": "MIT"
+}

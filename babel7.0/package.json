@@ -1,0 +1,19 @@
+{
+  "name": "babel7.0-demo",
+  "version": "1.0.0",
+  "description": "Babel 7.0 版本演示",
+  "main": "index.js",
+  "scripts": {
+    "build": "babel src -d lib",
+    "start": "node lib/index.js",
+    "dev": "babel src -d lib --watch"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.0.0",
+    "@babel/core": "^7.0.0",
+    "@babel/preset-env": "^7.0.0"
+  },
+  "dependencies": {
+    "@babel/polyfill": "^7.0.0"
+  }
+}
